@@ -1,0 +1,86 @@
+/* ------------------------------ reset ------------------------------ */
+* { margin: 0em; padding: 0em; }
+fieldset, img { border: none; }
+header, footer, nav, section, article, aside, hgroup { display: block }
+li { list-style:none; }
+ol { margin: 1em 3em; }
+ol li { margin: .5em; list-style-type: decimal; }
+tr td.sale-label-req { padding: .25em 0em;  }
+tr td input { margin: .25em 0em; }
+
+/* ------------------------------ html ------------------------------ */
+html#yellow { background: rgb(253,222,9); }
+html#orange { background: rgb(251,189,18); }
+html#white { background: rgb(255,255,255); }
+html#brown { background: rgb(95,83,74); }
+
+/* ------------------------------
+FOUNDATION
+------------------------------ */
+
+/* ------------------------------ links ------------------------------ */
+a { text-decoration: none; color: #36C; }
+a:hover { text-decoration: underline; }
+a:active { color: #666666; text-decoration: none; }
+
+/* ------------------------------ typography ------------------------------ */
+h1 { font-family: Oswald, Helvetica, Arial,sans-serif; text-shadow: 1px 1px 0 rgb(240,240,240); font-weight: 800; font-size: 2.5em; line-height: 1em; text-transform: uppercase; text-align: center; margin-bottom: 0em; line-height: 1.5em; }
+h2 { font-family: Lato, Helvetica, Arial,sans-serif;font-size: 1.25em; line-height: 1.25em; margin-bottom: .5em; }
+h3 { font-family: Lato, Oswald, Helvetica, Arial,sans-serif; font-size: 1.75em; line-height: 1.25em; text-align: center; }
+
+p { margin: 1.25em 0em; }
+
+/* ----------------------- classes ------------------------- */
+.centre { text-align:center; }
+.sale-header { color: rgb(255,255,255); background: rgb(0,65,128); border: 2px solid rgb(0,65,128); border-radius: 5px; -moz-border-radius: 5px; -webkit-border-radius: 5px; box-shadow: 0px 0px 8px rgba(0,65,128,5); -moz-box-shadow: 0px 0px 8px rgba(0,65,128,5); -khtml-box-shadow: 0px 0px 8px rgba(0,65,128,5); -webkit-box-shadow: 0px 0px 8px rgba(0,65,128,5); padding: .5em .5em; font-weight: bold; font-weight: 1.25em; margin-bottom: 1.5em; }
+.sale-orderbutton { padding: .25em; width:100%; cursor:pointer; font-size: 2em; font-weight:bold; letter-spacing: -1px; text-transform: capitalize; }
+.required { color: rgb(150,150,150); font-size: .8em; }
+.bgWhite85 { background-color: rgba(255,255,255,0.95); }
+.bgWhite50 { background-color: rgba(255,255,255,0.65); }
+.bgWhite20 { background-color: rgba(255,255,255,0.30); }
+.bgBlack50 { background-color: rgba(0,0,0,0.65); color: rgb(255,255,255); }
+
+.lucida { font-family: "Lucida Grande", "Lucida Sans Unicode", Helvetica, Arial, Helvetica, sans-serif; }
+
+.wide { width: 960px; margin: .5em auto; }
+.slim { width: 750px; margin: .5em auto; }
+
+/* ------------------------------
+LAYOUT
+------------------------------ */
+
+/* ------------------------------ header#order-header ------------------------------ */
+header#order-header { width: 750px; height: 375px; background: url(../img/header-order.png) no-repeat 0em 0em; }
+
+/* ------------------------------ div#letter ------------------------------ */
+div#letter { border: 5px solid rgb(240,240,240); border-radius: 5px; -moz-border-radius: 5px; -webkit-border-radius: 5px; }
+div#letter article { margin: 2em 2.5em .5em 2.5em; }
+div#letter article.top-order { background: rgb(255,255,255); margin-top: -100px; overflow: visible; border: 1px solid rgb(230,230,230); border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px; box-shadow: rgba(0,0,0,0.25) 0 0 4px, rgba(0,0,0,0.30) 0 3px 4px; -webkit-box-shadow: rgba(0,0,0,0.25) 0 0 4px, rgba(0,0,0,0.30) 0 3px 4px;  }
+
+div#letter img { padding: .25em; background: rgb(240,240,240); border: 2px solid rgb(200,200,200); border-radius: 5px; -moz-border-radius: 5px; -webkit-border-radius: 5px;  }
+div#letter img.no-style { padding: 0em; background: none; border: none; }
+
+/* ------------------------------ section#order-form ------------------------------ */
+section#order-form {}
+section#order-form input.btn { width: 450px; font-size: 1.5em; font-weight: bold; margin: .5em 0em 2em 0em; padding: .5em 0em; }
+section#order-form article { margin: 0em 0em; }
+section#order-form ul { margin: .5em 4em; }
+
+div#form { clear: both; overflow: hidden; margin: 0em 0em 2em 0em; padding: .5em 1em;  }
+
+/* ------------------------------ footer ------------------------------ */
+footer { padding: .5em 1em; margin: .5em auto; text-align: right; color: rgb(0,0,0); clear: both; }
+footer h5#logo a { float: left; width: 251px; height: 50px; display: block; text-indent: -2000em; background: url(../img/logo.png) no-repeat top left; }
+footer h5#logo span { text-indent: -2000em; }
+footer p { padding-top: .25em; }
+footer a {  color: rgb(0,0,0); }
+
+/* ------------------------------
+Addons
+------------------------------ */
+
+/* ----------------------- aside.secure ------------------------- */
+aside.secure { }
+h3.secure { background: url(../img/ico-secure.png) no-repeat 0em 0em; padding: .5em 0em .5em 70px; text-align: left; font-size: 1.5em; }
+h3.secure span { color: rgb(100,100,100); display: block; }
+
